@@ -15,5 +15,16 @@
       "datasourceTemplate": "github-releases",
       "packageNameTemplate": "astral-sh/uv"
     }
+  ],
+  "packageRules": [
+    {
+      "description": "Automerge docs dependencies",
+      "matchCategories": [
+        "python"
+      ],
+      "matchPackageNames": ["zensical", "mkdocstrings-python"],
+      "automerge": true,
+      "automergeType": "branch"
+    }
   ]
 }
