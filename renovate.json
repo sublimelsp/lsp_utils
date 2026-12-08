@@ -18,12 +18,11 @@
   ],
   "packageRules": [
     {
-      "description": "Automerge zensical, separately from the grouped pip updates so other dependencies don't block it",
+      "description": "Automerge docs dependencies",
       "matchCategories": [
         "python"
       ],
-      "matchPackageNames": ["zensical"],
-      "groupName": null,
+      "matchPackageNames": ["zensical", "mkdocstrings-python"],
       "automerge": true,
       "automergeType": "branch"
     }
