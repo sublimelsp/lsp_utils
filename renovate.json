@@ -15,5 +15,17 @@
       "datasourceTemplate": "github-releases",
       "packageNameTemplate": "astral-sh/uv"
     }
+  ],
+  "packageRules": [
+    {
+      "description": "Automerge zensical, separately from the grouped pip updates so other dependencies don't block it",
+      "matchCategories": [
+        "python"
+      ],
+      "matchPackageNames": ["zensical"],
+      "groupName": null,
+      "automerge": true,
+      "automergeType": "branch"
+    }
   ]
 }
