@@ -17,7 +17,7 @@ dynamic = ["version"]
 dev = [
   "basedpyright==1.40.2",
   "certifi==2026.11.20",
-  "ruff==0.17.6",
+  "ruff==0.17.8",
   "sublime-lib @ git+https://github.com/SublimeText/sublime_lib@v2.2.1",
   "sublime-text-stubs==4213.1",
   "typing-extensions==4.16.0",
@@ -76,29 +76,29 @@ fixable = ["ALL"]
 select = ["ALL"]
 ignore = [
   "any-type",  # https://docs.astral.sh/ruff/rules/any-type/
-  "blind-except",  # https://docs.astral.sh/ruff/rules/blind-except/
-  "missing-copyright-notice",  # https://docs.astral.sh/ruff/rules/missing-copyright-notice/
-  "complex-structure",  # https://docs.astral.sh/ruff/rules/complex-structure/
-  "undocumented-public-module",  # https://docs.astral.sh/ruff/rules/undocumented-public-module/
-  "undocumented-public-class",  # https://docs.astral.sh/ruff/rules/undocumented-public-class/
-  "undocumented-public-method",  # https://docs.astral.sh/ruff/rules/undocumented-public-method/
-  "undocumented-public-function",  # https://docs.astral.sh/ruff/rules/undocumented-public-function/
-  "undocumented-public-package",  # https://docs.astral.sh/ruff/rules/undocumented-public-package/
-  "undocumented-public-init",  # https://docs.astral.sh/ruff/rules/undocumented-public-init/
-  "incorrect-blank-line-before-class",
-  "multi-line-summary-first-line",
-  "docstring-missing-returns",  # https://docs.astral.sh/ruff/rules/docstring-missing-returns/
-  "docstring-missing-exception",  # https://docs.astral.sh/ruff/rules/docstring-missing-exception/
-  "import-outside-top-level",  # https://docs.astral.sh/ruff/rules/import-outside-top-level/
-  "too-many-branches",  # https://docs.astral.sh/ruff/rules/too-many-branches/
-  "too-many-arguments",  # https://docs.astral.sh/ruff/rules/too-many-arguments/
-  "too-many-statements",  # https://docs.astral.sh/ruff/rules/too-many-statements/
-  "too-many-nested-blocks",  # https://docs.astral.sh/ruff/rules/too-many-nested-blocks/
-  "no-self-use",  # https://docs.astral.sh/ruff/rules/no-self-use/
-  "bad-quotes-inline-string",  # https://docs.astral.sh/ruff/rules/bad-quotes-inline-string/#bad-quotes-inline-string-q000
   "assert",
+  "bad-quotes-inline-string",  # https://docs.astral.sh/ruff/rules/bad-quotes-inline-string/#bad-quotes-inline-string-q000
+  "catch-exception-or-base-exception",  # https://docs.astral.sh/ruff/rules/catch-exception-or-base-exception/
+  "complex-structure",  # https://docs.astral.sh/ruff/rules/complex-structure/
+  "import-outside-top-level",  # https://docs.astral.sh/ruff/rules/import-outside-top-level/
+  "incorrect-blank-line-before-class-docstring",
+  "missing-copyright-notice",  # https://docs.astral.sh/ruff/rules/missing-copyright-notice/
+  "missing-docstring-returns-section",  # https://docs.astral.sh/ruff/rules/missing-docstring-returns-section/
+  "multiline-docstring-summary-on-separate-line",
+  "raise-exception-or-base-exception",  # https://docs.astral.sh/ruff/rules/raise-exception-or-base-exception/
   "relative-imports",  # https://docs.astral.sh/ruff/rules/relative-imports/
-  "raise-vanilla-class",  # https://docs.astral.sh/ruff/rules/raise-vanilla-class/
+  "too-many-branches",  # https://docs.astral.sh/ruff/rules/too-many-branches/
+  "too-many-nested-blocks",  # https://docs.astral.sh/ruff/rules/too-many-nested-blocks/
+  "too-many-parameters",  # https://docs.astral.sh/ruff/rules/too-many-parameters/
+  "too-many-statements",  # https://docs.astral.sh/ruff/rules/too-many-statements/
+  "undocumented-public-class",  # https://docs.astral.sh/ruff/rules/undocumented-public-class/
+  "undocumented-public-function",  # https://docs.astral.sh/ruff/rules/undocumented-public-function/
+  "undocumented-public-init",  # https://docs.astral.sh/ruff/rules/undocumented-public-init/
+  "undocumented-public-method",  # https://docs.astral.sh/ruff/rules/undocumented-public-method/
+  "undocumented-public-module",  # https://docs.astral.sh/ruff/rules/undocumented-public-module/
+  "undocumented-public-package",  # https://docs.astral.sh/ruff/rules/undocumented-public-package/
+  "undocumented-raised-exception",  # https://docs.astral.sh/ruff/rules/undocumented-raised-exception/
+  "unused-self",  # https://docs.astral.sh/ruff/rules/unused-self/
 ]
 
 [tool.ruff.lint.isort]
