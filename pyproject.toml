@@ -15,7 +15,7 @@ dynamic = ["version"]
 
 [dependency-groups]
 dev = [
-  "basedpyright==1.40.2",
+  "basedpyright==1.40.3",
   "certifi==2026.11.20",
   "ruff==0.17.8",
   "sublime-lib @ git+https://github.com/SublimeText/sublime_lib@v2.2.1",
