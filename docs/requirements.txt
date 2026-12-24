@@ -1,2 +1,2 @@
-mkdocstrings-python==2.0.11
-zensical==0.1.7
+mkdocstrings-python==2.0.12
+zensical==0.1.8
